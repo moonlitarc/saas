@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+htmlcov/
+coverage.xml
+*.cover
+.coverage
+.tox/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Database
+*.db
+*.sqlite3
+
+# Logs & temp output
+*.log
+api-logs.txt
+api_logs*.txt
+compose_api_logs.txt
+db_logs.txt
+out.txt
+pytest_logs.txt
+pytest_out*.txt
+pytest_utf8*.txt
+test_out.txt
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Certbot (managed by Docker volume)
+certbot/
+
+# Byte-compiled
+*.pyc
